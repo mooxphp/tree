@@ -4,7 +4,7 @@
     "type": "library",
     "license": "MIT",
     "require": {
-        "moox/core": "5.3.2"
+        "moox/core": "5.3.3"
     },
     "suggest": {
         "kalnoy/nestedset": "Required for nested set tree indexes (^6.0)"
@@ -24,6 +24,9 @@
             "providers": [
                 "Moox\\Tree\\TreeServiceProvider"
             ]
+        },
+        "moox": {
+            "stability": "stable"
         }
     },
     "minimum-stability": "stable",
